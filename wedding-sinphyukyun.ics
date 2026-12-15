@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Wedding Invitation//MY
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wedding-20270104-sinphyukyun@invitation
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:ထက်ဝေယံထွန်း နှင့် စန်းစန်းဌေး မင်္ဂလာပွဲ
+LOCATION:မဟာဝိသုတာရာမ (တောင်) စာသင်တိုက်၊ ဆင်ဖြူကျွန်းမြို့၊ စလင်းမြို့နယ်၊ မကွေးတိုင်းဒေသကြီး
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:မင်္ဂလာပွဲ
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
