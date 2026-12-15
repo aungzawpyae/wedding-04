@@ -33,7 +33,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500&family=Noto+Sans+Myanmar:wght@400;500;600&family=Noto+Serif+Myanmar:wght@400;500;600&display=swap">
 <script>document.documentElement.classList.add('js')</script>
 <style>
-/* Layout idea: walk through the grass field (sky, hill green), then into the hall (velvet, gold).
+/* Layout idea: walk through the grass field (sky, hill green), then into the hall (champagne, gold).
    Base styles are for phones; min-width queries at the end add the wide layout. */
 :root {
   --sky: #d5e6f6;
@@ -42,7 +42,8 @@
   --hill-soft: #4d665b;
   --plume: #b495a8;
   --gold: #dcb767;
-  --velvet: #571428;
+  --champagne: #f8eeda;
+  --bronze: #86601c;
   --display: 'Noto Serif Myanmar', 'Myanmar MN', 'Pyidaungsu', 'Myanmar Text', serif;
   --body: 'Noto Sans Myanmar', 'Myanmar Sangam MN', 'Pyidaungsu', 'Myanmar Text', sans-serif;
   --latin: 'Alegreya', Georgia, serif;
@@ -142,10 +143,10 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 .side .parents { font-size: 17px; font-weight: 600; }
 .side .parents small { display: block; font-size: 15px; font-weight: 400; color: var(--hill-soft); }
 .side .rel { margin-top: 4px; }
-.side h3 { font-size: clamp(25px, 7.6vw, 36px); color: var(--velvet); margin-top: 16px; line-height: 1.7; }
+.side h3 { font-size: clamp(25px, 7.6vw, 36px); color: var(--bronze); margin-top: 16px; line-height: 1.7; }
 .side .deg { font-size: 17px; }
 .side .post { margin-top: 4px; }
-.card .and { display: flex; align-items: center; gap: 16px; margin: 30px 0; font: 500 20px/1.9 var(--display); color: #8a6420; }
+.card .and { display: flex; align-items: center; gap: 16px; margin: 30px 0; font: 500 20px/1.9 var(--display); color: var(--bronze); }
 .card .and::before, .card .and::after { content: ''; flex: 1; height: 1px; background: var(--gold); }
 .ask { margin-top: 34px; font: 500 17px/2.1 var(--display); text-wrap: balance; }
 
@@ -178,10 +179,12 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 .plan .solid { --btn: var(--gold); --btn-ink: var(--hill); }
 
 /* ---------- hall ---------- */
-.hall { background: var(--velvet); color: #f7e9dc; padding: var(--section) 0 0; }
+.hall { position: relative; overflow: hidden; background: linear-gradient(#fffaf0, var(--champagne) 40%, #f3e2c2); padding: 150px 0 0; text-align: center; }
+.hall .floral { top: 0; left: 0; }
+.hall .floral.tr { left: auto; right: 0; }
 .hall h2, .hall .note { padding: 0 var(--gutter); }
-.hall .note { color: #e2c6c0; }
-.arch { margin: 30px var(--gutter) 0; padding: 9px; border: 2px solid var(--gold); border-radius: 50vw 50vw 6px 6px; }
+.hall .note { color: #6b5a3a; }
+.arch { margin: 30px var(--gutter) 0; padding: 9px; background: #fffefb; box-shadow: 0 14px 40px rgba(134,96,28,.2); border: 2px solid var(--gold); border-radius: 50vw 50vw 6px 6px; }
 .arch img { width: 100%; aspect-ratio: 845 / 1184; object-fit: cover; border-radius: 50vw 50vw 2px 2px; }
 .throne { margin-top: 44px; }
 .throne img { width: 100%; }
@@ -242,7 +245,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
   .actions { grid-template-columns: repeat(2, max-content); }
   #open { width: 340px; }
   .wide-photo img { aspect-ratio: 16 / 11; object-position: 50% 82%; }
-  .arch { max-width: 460px; }
+  .arch { max-width: 460px; margin-inline: auto; }
 }
 @media (min-width: 960px) {
   .cover-photo { position: absolute; right: var(--gutter); top: 7vh; height: 80vh; margin: 0; }
@@ -262,9 +265,10 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
   .wide-photo img { aspect-ratio: 21 / 10; object-position: 50% 84%; }
   .events { display: grid; grid-template-columns: 1fr 1fr; column-gap: 80px; }
   .event + .event { margin: 0; padding: 0; border: 0; }
-  .hall { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); column-gap: 64px; padding: var(--section) var(--gutter); align-items: end; }
+  .hall { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); column-gap: 64px; padding: 150px var(--gutter) var(--section); align-items: center; }
   .hall h2, .hall .note { padding: 0; grid-column: 1 / -1; }
   .arch { margin: 40px 0 0; }
+  .throne { margin-top: 40px; padding: 9px; background: #fffefb; border: 2px solid var(--gold); border-radius: 6px; box-shadow: 0 14px 40px rgba(134,96,28,.2); }
   .thanks-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; padding-top: 0; }
   .thanks-text { padding: 40px 64px; }
 }
@@ -379,6 +383,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
   </section>
 
   <section class="hall">
+    <i class="floral"></i><i class="floral tr"></i>
     <h2>မြန်မာ့ရိုးရာ မင်္ဂလာပုံရိပ်များ</h2>
     <p class="note">ပုံကို နှိပ်၍ အကြီးချဲ့ကြည့်နိုင်ပါသည်။</p>
     <figure class="arch"><button class="zoom" type="button" data-photo><img src="images/1.webp" width="845" height="1184" loading="lazy" alt="မြန်မာဝတ်စုံဖြင့် သတို့သားနှင့် သတို့သမီး"></button></figure>
