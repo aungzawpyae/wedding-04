@@ -39,13 +39,13 @@
 /* Single-weight fonts: the 400-700 range stops browsers from faking a bold */
 @font-face { font-family: 'Masterpiece Taw Win'; src: url('fonts/MasterpieceTawWin.ttf') format('truetype'); font-weight: 400 700; font-display: swap; }
 @font-face { font-family: 'Myanmar Gantgaw'; src: url('fonts/MyanmarGantgaw.ttf') format('truetype'); font-weight: 400 700; font-display: swap; }
-/* Layout idea: walk through the grass field (sky, hill green), then into the hall (champagne, gold).
+/* Layout idea: walk through the grass field (sky, cocoa brown), then into the hall (champagne, gold).
    Base styles are for phones; min-width queries at the end add the wide layout. */
 :root {
   --sky: #d5e6f6;
   --mist: #f1f6fb;
-  --hill: #1d3a2f;
-  --hill-soft: #4d665b;
+  --cocoa: #4a3420;
+  --cocoa-soft: #75604a;
   --plume: #b495a8;
   --gold: #dcb767;
   --champagne: #f8eeda;
@@ -60,7 +60,7 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
-  margin: 0; background: var(--mist); color: var(--hill);
+  margin: 0; background: var(--mist); color: var(--cocoa);
   font: 400 16px/2 var(--body); overflow-x: clip;
 }
 body.locked { overflow: hidden; }
@@ -81,7 +81,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
   min-height: 52px; padding: 6px 22px; border: 1px solid currentColor; border-radius: 6px;
   background: none; text-decoration: none; font-weight: 500; line-height: 1.8; cursor: pointer;
 }
-.btn.solid { background: var(--btn, var(--hill)); border-color: transparent; color: var(--btn-ink, #fff); }
+.btn.solid { background: var(--btn, var(--cocoa)); border-color: transparent; color: var(--btn-ink, #fff); }
 .btn:active { transform: translateY(1px); }
 .btn svg { width: 20px; height: 20px; flex: none; }
 .zoom { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
@@ -108,7 +108,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 .cover-text .kind, .hero-text .kind { font: 500 clamp(20px, 5.9vw, 28px)/1.75 var(--display); color: var(--bronze); }
 .cover-text .name { font: 500 clamp(28px, 8.8vw, 52px)/1.65 var(--display); margin-top: 6px; }
 .cover-text .kind + .name { margin-top: 14px; }
-.cover-text .and { font-size: 18px; line-height: 1.7; color: var(--hill-soft); }
+.cover-text .and { font-size: 18px; line-height: 1.7; color: var(--cocoa-soft); }
 .cover-foot { display: grid; gap: 12px; }
 #guest {
   justify-self: start; max-width: 100%; padding: 4px 14px; border-radius: 6px;
@@ -123,7 +123,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 .hero { background: linear-gradient(var(--sky), #d9e9f8); position: relative; }
 .hero-text { padding: max(40px, calc(env(safe-area-inset-top) + 24px)) var(--gutter) 0; position: relative; z-index: 1; }
 .hero h1 { font-size: clamp(31px, 9.8vw, 64px); line-height: 1.65; margin-top: 12px; }
-.hero h1 small { display: block; margin-bottom: 6px; font: 400 18px/1.8 var(--body); color: var(--hill-soft); }
+.hero h1 small { display: block; margin-bottom: 6px; font: 400 18px/1.8 var(--body); color: var(--cocoa-soft); }
 .hero h1 span { display: block; }
 .hero .when { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; font-size: 15px; line-height: 1.85; }
 .hero .when b { display: block; font-size: 16px; font-weight: 600; }
@@ -139,7 +139,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 .card {
   position: relative; max-width: 560px; margin: 0 auto; padding: 150px 22px 160px; text-align: center; overflow: hidden;
   background: #fffefb; border: 2px solid var(--gold); border-radius: 8px;
-  box-shadow: inset 0 0 0 6px #fffefb, inset 0 0 0 7px rgba(220,183,103,.65), 0 14px 40px rgba(29,58,47,.16);
+  box-shadow: inset 0 0 0 6px #fffefb, inset 0 0 0 7px rgba(220,183,103,.65), 0 14px 40px rgba(74,52,32,.16);
 }
 .floral { position: absolute; top: 7px; left: 7px; width: min(49%, 300px); aspect-ratio: 320 / 270; background: url(images/floral.svg) 0 0 / 100% no-repeat; pointer-events: none; }
 .floral.tr { left: auto; right: 7px; transform: scaleX(-1); }
@@ -148,10 +148,10 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 .card h2, .sides, .ask { position: relative; }
 .letter h2 { margin-bottom: 26px; }
 .side p { font-size: 15px; }
-.kin { color: var(--hill-soft); }
+.kin { color: var(--cocoa-soft); }
 .kin + .kin, .parents { margin-top: 12px; }
 .side .parents { font-size: 17px; font-weight: 600; }
-.side .parents small { display: block; font-size: 15px; font-weight: 400; color: var(--hill-soft); }
+.side .parents small { display: block; font-size: 15px; font-weight: 400; color: var(--cocoa-soft); }
 .side .rel { margin-top: 4px; }
 .side h3 { font-size: clamp(25px, 7.6vw, 36px); color: var(--bronze); margin-top: 16px; line-height: 1.7; }
 .side .deg { font-size: 17px; }
@@ -163,30 +163,30 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 .wide-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 32% 50%; }
 
 /* ---------- programme ---------- */
-.plan { background: var(--hill); color: #e9f1ec; padding: var(--section) var(--gutter); }
+.plan { background: var(--cocoa); color: #f8f0e2; padding: var(--section) var(--gutter); }
 .plan dt { color: var(--gold); font-size: 15px; }
 .plan dd { margin: 6px 0 0; }
-.plan .region { color: #b4c6bc; }
+.plan .region { color: #d6c4a8; }
 .plan .big { font: 500 23px/1.85 var(--display); }
-.event + .event { margin-top: 56px; padding-top: 30px; border-top: 1px solid rgba(233,241,236,.25); }
+.event + .event { margin-top: 56px; padding-top: 30px; border-top: 1px solid rgba(248,240,226,.25); }
 .event h3 { font-size: 23px; }
 /* Each moon shows the real phase: လဆန်း ၁၄ is one night before full, လပြည့်ကျော် ၁၁ is a thin crescent */
 .moon {
   width: min(250px, 68vw); aspect-ratio: 1; border-radius: 50%; margin: 26px 0 22px;
-  display: grid; place-content: center; text-align: center; color: var(--hill);
+  display: grid; place-content: center; text-align: center; color: var(--cocoa);
   background: radial-gradient(circle at 64% 42%, #fffaf0, #f2e6c8 62%, #dcc99b);
-  box-shadow: inset 15px 0 16px -7px rgba(29,58,47,.75), 0 0 70px rgba(242,230,200,.28);
+  box-shadow: inset 15px 0 16px -7px rgba(74,52,32,.75), 0 0 70px rgba(242,230,200,.28);
 }
-.moon.waning { color: #f6ecd2; background: #2b4c3f; box-shadow: inset 17px 0 5px -4px #f2e6c8, 0 0 60px rgba(242,230,200,.12); }
+.moon.waning { color: #f6ecd2; background: #5d4530; box-shadow: inset 17px 0 5px -4px #f2e6c8, 0 0 60px rgba(242,230,200,.12); }
 .moon b { font: 600 76px/1.35 var(--display); display: block; height: 118px; }
 .moon span { font-weight: 500; line-height: 1.8; }
 .week { list-style: none; display: grid; grid-template-columns: repeat(7, 1fr); margin: 22px 0 0; padding: 0; text-align: center; max-width: 440px; }
-.week li { display: grid; padding: 6px 0; border-radius: 6px; line-height: 1.8; color: #b4c6bc; }
+.week li { display: grid; padding: 6px 0; border-radius: 6px; line-height: 1.8; color: #d6c4a8; }
 .week small { font-size: 13px; }
-.week .day { background: var(--gold); color: var(--hill); font-weight: 600; }
+.week .day { background: var(--gold); color: var(--cocoa); font-weight: 600; }
 .plan dl { display: grid; gap: 26px; margin: 38px 0 0; }
 .actions { display: grid; gap: 12px; margin-top: 34px; }
-.plan .solid { --btn: var(--gold); --btn-ink: var(--hill); }
+.plan .solid { --btn: var(--gold); --btn-ink: var(--cocoa); }
 
 /* ---------- hall ---------- */
 .hall { position: relative; overflow: hidden; background: linear-gradient(#fffaf0, var(--champagne) 40%, #f3e2c2); padding: 150px 0 var(--section); text-align: center; }
@@ -210,7 +210,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 /* ---------- gift ---------- */
 .gift { padding: var(--section) var(--gutter); display: grid; gap: 26px; justify-items: center; text-align: center; }
 .gift > div { display: grid; justify-items: center; width: 100%; }
-.gift .qr { width: min(100%, 300px); background: #fff; border: 1px solid rgba(29,58,47,.2); border-radius: 8px; padding: 8px; }
+.gift .qr { width: min(100%, 300px); background: #fff; border: 1px solid rgba(74,52,32,.2); border-radius: 8px; padding: 8px; }
 .gift .qr img { width: 100%; }
 .gift .btn { width: min(100%, 300px); margin-top: 12px; }
 
@@ -221,14 +221,14 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 .thanks-text { padding: 46px var(--gutter) 0; position: relative; z-index: 1; }
 .thanks-text .names { font: 500 19px/2 var(--display); margin-top: 14px; }
 .thanks canvas { display: block; width: 100%; height: 300px; margin-top: -40px; }
-.credit { background: var(--hill); color: #c9d8cf; padding: 22px var(--gutter) calc(96px + env(safe-area-inset-bottom)); font-size: 16px; }
+.credit { background: var(--cocoa); color: #dfd0b8; padding: 22px var(--gutter) calc(96px + env(safe-area-inset-bottom)); font-size: 16px; }
 .credit a { display: inline-block; padding: 8px 0; }
 
 /* ---------- dock ---------- */
 .dock {
   position: fixed; z-index: 20; left: 50%; bottom: max(12px, env(safe-area-inset-bottom)); transform: translateX(-50%);
   display: flex; width: min(calc(100% - 24px), 420px); padding: 5px; border-radius: 10px;
-  background: rgba(255,255,255,.95); color: var(--hill); box-shadow: 0 6px 24px rgba(16,32,26,.28);
+  background: rgba(255,255,255,.95); color: var(--cocoa); box-shadow: 0 6px 24px rgba(40,28,16,.28);
 }
 .dock[hidden] { display: none; }
 .dock > * {
@@ -236,25 +236,25 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
   display: flex; flex-direction: column; align-items: center; gap: 1px; text-decoration: none; font-size: 12.5px; line-height: 1.8;
 }
 .dock svg { width: 21px; height: 21px; }
-.dock [aria-pressed="true"] { background: #e3ede7; }
+.dock [aria-pressed="true"] { background: #f3e8d4; }
 .dock .off, .dock [aria-pressed="true"] .on { display: block; }
 .dock .on, .dock [aria-pressed="true"] .off { display: none; }
 #toast {
   position: fixed; z-index: 60; left: 50%; bottom: 92px; transform: translateX(-50%); width: max-content; max-width: 88vw;
-  background: var(--hill); color: #fff; padding: 6px 18px; border-radius: 6px; font-size: 15px;
+  background: var(--cocoa); color: #fff; padding: 6px 18px; border-radius: 6px; font-size: 15px;
 }
 #toast:empty { display: none; }
 
 /* ---------- photo viewer: native swipe ---------- */
-#viewer { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #0f1d18; color: #fff; overflow: hidden; }
-#viewer::backdrop { background: #0f1d18; }
+#viewer { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #1c140c; color: #fff; overflow: hidden; }
+#viewer::backdrop { background: #1c140c; }
 .track { display: flex; height: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .track::-webkit-scrollbar { display: none; }
 .track img { flex: none; width: 100vw; height: 100%; object-fit: contain; scroll-snap-align: center; scroll-snap-stop: always; }
 .viewer-bar { position: absolute; z-index: 1; inset: max(10px, env(safe-area-inset-top)) 12px auto; display: flex; justify-content: space-between; align-items: center; }
 .viewer-bar button { min-width: 64px; min-height: 48px; border: 0; border-radius: 6px; background: rgba(255,255,255,.16); cursor: pointer; }
 
-.viewer-nav { display: none; position: absolute; z-index: 1; top: 50%; width: 56px; height: 56px; margin-top: -28px; padding: 15px; border: 0; border-radius: 50%; background: rgba(15,29,24,.6); color: #fff; cursor: pointer; }
+.viewer-nav { display: none; position: absolute; z-index: 1; top: 50%; width: 56px; height: 56px; margin-top: -28px; padding: 15px; border: 0; border-radius: 50%; background: rgba(28,20,12,.6); color: #fff; cursor: pointer; }
 #viewer-prev { left: 16px; }
 #viewer-next { right: 16px; }
 @media (hover: hover) { .viewer-nav { display: block; } }
