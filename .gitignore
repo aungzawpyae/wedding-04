@@ -1,3 +1,4 @@
 .DS_Store
 # Original source files; the site uses the copies in images/
 /*.jpg
+/image/

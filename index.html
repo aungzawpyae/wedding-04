@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ထက်ဝေယံထွန်း နှင့် စန်းစန်းဌေး မင်္ဂလာဖိတ်စာ</title>
+<title>ဒေါက်တာထက်ဝေယံထွန်းနှင့် ဒေါက်တာစန်းစန်းဌေး တို့၏ မင်္ဂလာပွဲဖိတ်ကြားလွှာ</title>
 <meta name="description" content="၂၃ ဒီဇင်ဘာ ၂၀၂၆၊ ပင်လောင်းမြို့၊ လောကနတ်ခန်းမ နှင့် ၄ ဇန်နဝါရီ ၂၀၂၇၊ ဆင်ဖြူကျွန်းမြို့၊ မဟာဝိသုတာရာမ (တောင်) စာသင်တိုက်">
 
 <!-- Link preview: Facebook, Messenger, Viber, Telegram. If the domain changes, update every address below and SHARE_URL in the script. -->
@@ -11,8 +11,8 @@
 <meta property="og:url" content="https://htet-san-wedding.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="my_MM">
-<meta property="og:site_name" content="မင်္ဂလာဖိတ်စာ">
-<meta property="og:title" content="ထက်ဝေယံထွန်း နှင့် စန်းစန်းဌေး မင်္ဂလာဖိတ်စာ">
+<meta property="og:site_name" content="မင်္ဂလာပွဲဖိတ်ကြားလွှာ">
+<meta property="og:title" content="ဒေါက်တာထက်ဝေယံထွန်းနှင့် ဒေါက်တာစန်းစန်းဌေး တို့၏ မင်္ဂလာပွဲဖိတ်ကြားလွှာ">
 <meta property="og:description" content="၂၃ ဒီဇင်ဘာ ၂၀၂၆၊ ပင်လောင်းမြို့၊ လောကနတ်ခန်းမ နှင့် ၄ ဇန်နဝါရီ ၂၀၂၇၊ ဆင်ဖြူကျွန်းမြို့၊ မဟာဝိသုတာရာမ (တောင်) စာသင်တိုက်">
 <meta property="og:image" content="https://htet-san-wedding.vercel.app/images/og.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -20,7 +20,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="သတို့သား ထက်ဝေယံထွန်း နှင့် သတို့သမီး စန်းစန်းဌေး ကိုင်းပန်းခင်းထဲတွင်">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ထက်ဝေယံထွန်း နှင့် စန်းစန်းဌေး မင်္ဂလာဖိတ်စာ">
+<meta name="twitter:title" content="ဒေါက်တာထက်ဝေယံထွန်းနှင့် ဒေါက်တာစန်းစန်းဌေး တို့၏ မင်္ဂလာပွဲဖိတ်ကြားလွှာ">
 <meta name="twitter:description" content="၂၃ ဒီဇင်ဘာ ၂၀၂၆၊ ပင်လောင်းမြို့၊ လောကနတ်ခန်းမ နှင့် ၄ ဇန်နဝါရီ ၂၀၂၇၊ ဆင်ဖြူကျွန်းမြို့၊ မဟာဝိသုတာရာမ (တောင်) စာသင်တိုက်">
 <meta name="twitter:image" content="https://htet-san-wedding.vercel.app/images/og.jpg">
 
@@ -31,9 +31,14 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="fonts/MasterpieceTawWin.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="fonts/MyanmarGantgaw.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;500&family=Noto+Sans+Myanmar:wght@400;500;600&family=Noto+Serif+Myanmar:wght@400;500;600&display=swap">
 <script>document.documentElement.classList.add('js')</script>
 <style>
+/* Single-weight fonts: the 400-700 range stops browsers from faking a bold */
+@font-face { font-family: 'Masterpiece Taw Win'; src: url('fonts/MasterpieceTawWin.ttf') format('truetype'); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: 'Myanmar Gantgaw'; src: url('fonts/MyanmarGantgaw.ttf') format('truetype'); font-weight: 400 700; font-display: swap; }
 /* Layout idea: walk through the grass field (sky, hill green), then into the hall (champagne, gold).
    Base styles are for phones; min-width queries at the end add the wide layout. */
 :root {
@@ -45,8 +50,8 @@
   --gold: #dcb767;
   --champagne: #f8eeda;
   --bronze: #86601c;
-  --display: 'Noto Serif Myanmar', 'Myanmar MN', 'Pyidaungsu', 'Myanmar Text', serif;
-  --body: 'Noto Sans Myanmar', 'Myanmar Sangam MN', 'Pyidaungsu', 'Myanmar Text', sans-serif;
+  --display: 'Masterpiece Taw Win', 'Noto Serif Myanmar', 'Myanmar MN', 'Pyidaungsu', 'Myanmar Text', serif;
+  --body: 'Myanmar Gantgaw', 'Noto Sans Myanmar', 'Myanmar Sangam MN', 'Pyidaungsu', 'Myanmar Text', sans-serif;
   --latin: 'Alegreya', Georgia, serif;
   --gutter: 24px;
   --section: 72px;
@@ -67,6 +72,9 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .latin { font-family: var(--latin); line-height: 1.5; }
 .nb { white-space: nowrap; }
+/* One Burmese phrase: moves to the next line whole, and only breaks inside if it is wider than the column */
+.ph { display: inline-block; max-width: 100%; }
+.side p, .ask, .thanks-text p, .plan p, .plan .big, .hero li { text-wrap: balance; }
 
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 10px;
@@ -96,9 +104,11 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 .cover-photo { flex: 1; min-height: 0; margin: 14px 0 18px; display: flex; justify-content: center; }
 .cover-photo .frame { height: 100%; max-height: 560px; aspect-ratio: .76; padding: 7px; border: 2px solid var(--gold); border-radius: 50vw 50vw 6px 6px; background: rgba(255,255,255,.55); }
 .cover-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; border-radius: 50vw 50vw 2px 2px; }
-.cover-text .kind { font-size: 15px; }
-.cover-text .name { font: 500 clamp(28px, 8.6vw, 52px)/1.65 var(--display); margin-top: 6px; }
-.cover-text .and { font-size: 16px; color: var(--hill-soft); }
+/* Cover and first page share one scale: heading, small words, names */
+.cover-text .kind, .hero-text .kind { font: 500 clamp(20px, 5.9vw, 28px)/1.75 var(--display); color: var(--bronze); }
+.cover-text .name { font: 500 clamp(28px, 8.8vw, 52px)/1.65 var(--display); margin-top: 6px; }
+.cover-text .kind + .name { margin-top: 14px; }
+.cover-text .and { font-size: 18px; line-height: 1.7; color: var(--hill-soft); }
 .cover-foot { display: grid; gap: 12px; }
 #guest {
   justify-self: start; max-width: 100%; padding: 4px 14px; border-radius: 6px;
@@ -112,16 +122,15 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 /* ---------- hero: names on the sky, photo rises out of it ---------- */
 .hero { background: linear-gradient(var(--sky), #d9e9f8); position: relative; }
 .hero-text { padding: max(40px, calc(env(safe-area-inset-top) + 24px)) var(--gutter) 0; position: relative; z-index: 1; }
-.hero-text .kind { font-size: 15px; font-weight: 500; }
-.hero h1 { font-size: clamp(35px, 11.2vw, 76px); line-height: 1.65; margin-top: 6px; }
-.hero h1 small { display: block; margin-bottom: 10px; font: 400 16px/1.9 var(--body); color: var(--hill-soft); }
+.hero h1 { font-size: clamp(31px, 9.8vw, 64px); line-height: 1.65; margin-top: 12px; }
+.hero h1 small { display: block; margin-bottom: 6px; font: 400 18px/1.8 var(--body); color: var(--hill-soft); }
 .hero h1 span { display: block; }
 .hero .when { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; font-size: 15px; line-height: 1.85; }
 .hero .when b { display: block; font-size: 16px; font-weight: 600; }
 .hero figure { margin-top: -20px; }
 .hero img {
-  width: 100%; aspect-ratio: 1 / 1.06; object-fit: cover; object-position: 45% 100%;
-  -webkit-mask-image: linear-gradient(transparent, #000 24%); mask-image: linear-gradient(transparent, #000 24%);
+  width: 100%; aspect-ratio: 1 / 1.3; object-fit: cover; object-position: 50% 0;
+  -webkit-mask-image: linear-gradient(transparent, #000 20%); mask-image: linear-gradient(transparent, #000 20%);
 }
 
 /* ---------- letter: the printed card, standing in the grass ---------- */
@@ -151,7 +160,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 .card .and::before, .card .and::after { content: ''; flex: 1; height: 1px; background: var(--gold); }
 .ask { margin-top: 34px; font: 500 17px/2.1 var(--display); text-wrap: balance; }
 
-.wide-photo img { width: 100%; aspect-ratio: 1 / 1.02; object-fit: cover; object-position: 52% 100%; }
+.wide-photo img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 32% 50%; }
 
 /* ---------- programme ---------- */
 .plan { background: var(--hill); color: #e9f1ec; padding: var(--section) var(--gutter); }
@@ -169,7 +178,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
   box-shadow: inset 15px 0 16px -7px rgba(29,58,47,.75), 0 0 70px rgba(242,230,200,.28);
 }
 .moon.waning { color: #f6ecd2; background: #2b4c3f; box-shadow: inset 17px 0 5px -4px #f2e6c8, 0 0 60px rgba(242,230,200,.12); }
-.moon b { font: 600 92px/1.35 var(--display); display: block; height: 118px; }
+.moon b { font: 600 76px/1.35 var(--display); display: block; height: 118px; }
 .moon span { font-weight: 500; line-height: 1.8; }
 .week { list-style: none; display: grid; grid-template-columns: repeat(7, 1fr); margin: 22px 0 0; padding: 0; text-align: center; max-width: 440px; }
 .week li { display: grid; padding: 6px 0; border-radius: 6px; line-height: 1.8; color: #b4c6bc; }
@@ -180,19 +189,26 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 .plan .solid { --btn: var(--gold); --btn-ink: var(--hill); }
 
 /* ---------- hall ---------- */
-.hall { position: relative; overflow: hidden; background: linear-gradient(#fffaf0, var(--champagne) 40%, #f3e2c2); padding: 150px 0 0; text-align: center; }
+.hall { position: relative; overflow: hidden; background: linear-gradient(#fffaf0, var(--champagne) 40%, #f3e2c2); padding: 150px 0 var(--section); text-align: center; }
 .hall .floral { top: 0; left: 0; }
 .hall .floral.tr { left: auto; right: 0; }
 .hall h2, .hall .note { padding: 0 var(--gutter); }
 .hall .note { color: #6b5a3a; }
-.arch { margin: 30px var(--gutter) 0; padding: 9px; background: #fffefb; box-shadow: 0 14px 40px rgba(134,96,28,.2); border: 2px solid var(--gold); border-radius: 50vw 50vw 6px 6px; }
-.arch img { width: 100%; aspect-ratio: 845 / 1184; object-fit: cover; border-radius: 50vw 50vw 2px 2px; }
-.throne { margin-top: 44px; }
-.throne img { width: 100%; }
+/* Tile shapes follow the photos, so almost nothing is cropped. Two columns on phones, three on wide screens. */
+.gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 30px 14px 0; }
+.gallery figure { padding: 4px; background: #fffefb; border: 1px solid var(--gold); border-radius: 6px; box-shadow: 0 8px 24px rgba(134,96,28,.16); aspect-ratio: 1.3; min-width: 0; }
+.gallery .zoom { height: 100%; overflow: hidden; border-radius: 3px; }
+.gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.gallery .lead, .gallery .wide { grid-column: 1 / -1; aspect-ratio: 1184 / 845; }
+.gallery .tall { grid-row: span 2; aspect-ratio: auto; position: relative; }
+.gallery .tall .zoom { position: absolute; inset: 4px; width: auto; height: auto; }
+.gallery .tall img { position: absolute; inset: 0; }
+.gallery .arch { grid-column: 1 / -1; width: calc(100% - 20px); max-width: 460px; margin: 0 auto 14px; padding: 8px; aspect-ratio: 845 / 1184; border-width: 2px; border-radius: 50vw 50vw 6px 6px; }
+.gallery .arch .zoom { border-radius: 50vw 50vw 2px 2px; }
+@media (hover: hover) { .gallery .zoom:hover img { transform: scale(1.04); } }
 
 /* ---------- gift ---------- */
 .gift { padding: var(--section) var(--gutter); display: grid; gap: 26px; justify-items: center; text-align: center; }
-.gift p { max-width: 34em; text-wrap: balance; }
 .gift > div { display: grid; justify-items: center; width: 100%; }
 .gift .qr { width: min(100%, 300px); background: #fff; border: 1px solid rgba(29,58,47,.2); border-radius: 8px; padding: 8px; }
 .gift .qr img { width: 100%; }
@@ -201,8 +217,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 /* ---------- thanks ---------- */
 .thanks { background: linear-gradient(var(--mist), var(--sky) 45%, #e8dfe6); position: relative; overflow: hidden; }
 .thanks .close-up { overflow: hidden; }
-/* Crop photo 3 to the hands and the two silver bowls */
-.close-up img { width: 100%; aspect-ratio: 1 / .92; object-fit: cover; object-position: 49% 58%; transform: scale(1.65); transform-origin: 48% 52%; }
+.close-up img { width: 100%; aspect-ratio: 1280 / 1099; object-fit: cover; }
 .thanks-text { padding: 46px var(--gutter) 0; position: relative; z-index: 1; }
 .thanks-text .names { font: 500 19px/2 var(--display); margin-top: 14px; }
 .thanks canvas { display: block; width: 100%; height: 300px; margin-top: -40px; }
@@ -239,14 +254,22 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 .viewer-bar { position: absolute; z-index: 1; inset: max(10px, env(safe-area-inset-top)) 12px auto; display: flex; justify-content: space-between; align-items: center; }
 .viewer-bar button { min-width: 64px; min-height: 48px; border: 0; border-radius: 6px; background: rgba(255,255,255,.16); cursor: pointer; }
 
+.viewer-nav { display: none; position: absolute; z-index: 1; top: 50%; width: 56px; height: 56px; margin-top: -28px; padding: 15px; border: 0; border-radius: 50%; background: rgba(15,29,24,.6); color: #fff; cursor: pointer; }
+#viewer-prev { left: 16px; }
+#viewer-next { right: 16px; }
+@media (hover: hover) { .viewer-nav { display: block; } }
+
 /* ---------- wider screens ---------- */
 @media (min-width: 600px) {
+  br.phone { display: none; }
   :root { --gutter: 44px; --section: 96px; }
   h2 { font-size: 32px; }
   .actions { grid-template-columns: repeat(2, max-content); }
   #open { width: 340px; }
-  .wide-photo img { aspect-ratio: 16 / 11; object-position: 50% 82%; }
-  .arch { max-width: 460px; margin-inline: auto; }
+  .wide-photo img { aspect-ratio: 1280 / 647; }
+  .gallery { gap: 16px; margin-inline: var(--gutter); }
+  .gallery figure { padding: 6px; }
+  .gallery .tall .zoom { inset: 6px; }
 }
 @media (min-width: 960px) {
   .cover-photo { position: absolute; right: var(--gutter); top: 7vh; height: 80vh; margin: 0; }
@@ -256,20 +279,21 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
   .hero-text { padding: 60px 0 60px var(--gutter); }
   .hero figure { margin: 0; height: 100%; }
   .hero .zoom { height: 100%; }
-  .hero h1 { font-size: clamp(52px, 5vw, 72px); }
-  .hero img { height: 100%; aspect-ratio: auto; object-position: 60% 100%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 30%); mask-image: linear-gradient(90deg, transparent, #000 30%); }
+  .hero h1 { font-size: clamp(46px, 4.4vw, 64px); }
+  .hero img { height: 100%; aspect-ratio: auto; object-position: 50% 12%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%); mask-image: linear-gradient(90deg, transparent, #000 22%); }
   .letter { padding: 80px 40px 170px; }
   .card { max-width: 1080px; padding: 190px 72px 210px; }
   .sides { display: grid; grid-template-columns: 1fr auto 1fr; gap: 40px; align-items: center; }
   .card .and { flex-direction: column; align-self: stretch; margin: 0; }
   .card .and::before, .card .and::after { width: 1px; height: auto; }
-  .wide-photo img { aspect-ratio: 21 / 10; object-position: 50% 84%; }
   .events { display: grid; grid-template-columns: 1fr 1fr; column-gap: 80px; }
   .event + .event { margin: 0; padding: 0; border: 0; }
-  .hall { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); column-gap: 64px; padding: 150px var(--gutter) var(--section); align-items: center; }
-  .hall h2, .hall .note { padding: 0; grid-column: 1 / -1; }
-  .arch { margin: 40px 0 0; }
-  .throne { margin-top: 40px; padding: 9px; background: #fffefb; border: 2px solid var(--gold); border-radius: 6px; box-shadow: 0 14px 40px rgba(134,96,28,.2); }
+  .gallery { grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 44px; }
+  .gallery .arch { grid-column: auto; width: 100%; height: 100%; max-width: none; margin: 0; aspect-ratio: auto; position: relative; }
+  .gallery .arch .zoom { position: absolute; inset: 8px; width: auto; height: auto; }
+  .gallery .arch img { position: absolute; inset: 0; object-position: 50% 30%; }
+  .gallery .lead { grid-column: span 2; }
+  .gallery .wide { grid-column: auto; aspect-ratio: 1.3; }
   .thanks-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; padding-top: 0; }
   .thanks-text { padding: 40px 64px; }
 }
@@ -290,7 +314,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
     <p class="and">နှင့်</p>
     <p class="name">စန်းစန်းဌေး</p>
   </div>
-  <figure class="cover-photo"><div class="frame"><img src="images/1.webp" width="845" height="1184" fetchpriority="high" alt="မြန်မာဝတ်စုံဖြင့် သတို့သားနှင့် သတို့သမီး"></div></figure>
+  <figure class="cover-photo"><div class="frame"><img src="images/standing.webp" width="845" height="1184" fetchpriority="high" alt="မြန်မာဝတ်စုံဖြင့် သတို့သားနှင့် သတို့သမီး"></div></figure>
   <canvas id="cover-front" aria-hidden="true"></canvas>
   <div class="cover-foot">
     <p id="guest" hidden></p>
@@ -311,39 +335,39 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
         <li><b>၄ ဇန်နဝါရီ ၂၀၂၇ (တနင်္လာနေ့)</b>ဆင်ဖြူကျွန်းမြို့၊ <span class="nb">မဟာဝိသုတာရာမ (တောင်)</span> <span class="nb">စာသင်တိုက်</span></li>
       </ul>
     </div>
-    <figure><button class="zoom" type="button" data-photo><img src="images/2.webp" width="1600" height="1589" fetchpriority="high" alt="ကိုင်းပန်းခင်းထဲတွင် သတို့သားနှင့် သတို့သမီး"></button></figure>
+    <figure><button class="zoom" type="button" data-photo><img src="images/grass.webp" width="853" height="1280" fetchpriority="high" alt="ကိုင်းပန်းခင်းထဲတွင် ပွေ့ဖက်ထားသော သတို့သားနှင့် သတို့သမီး"></button></figure>
   </section>
 
   <section class="letter" id="letter">
     <canvas id="letter-field" aria-hidden="true"></canvas>
     <div class="card">
     <i class="floral"></i><i class="floral tr"></i><i class="floral bl"></i><i class="floral br"></i>
-    <h2>မိဘများ၏ ဖိတ်ကြားချက်</h2>
+    <h2>မင်္ဂလာပွဲ ဖိတ်ကြားလွှာ</h2>
     <div class="sides">
       <div class="side">
-        <p class="kin">မကွေးတိုင်းဒေသကြီး၊ စလင်းမြို့နယ်၊ ဇီးဖြူပင်ကျေးရွာအုပ်စု၊ ကြူတော ပတ္တမြားကွက်သစ်နေ <span class="nb">ဒေါ်မြင့်မြင့်စိုး</span> (အလယ်တန်းပြ-ငြိမ်း) ၏ တူ/သား</p>
-        <p class="kin">ဆင်ဖြူကျွန်းမြို့၊ အမှတ် (၃) ရပ်ကွက်နေ <span class="nb">ဦးမြင့်မိုရ်ထွန်း</span> + <span class="nb">ဒေါ်သက်နှင်းစိုး</span> (တော်ဝင်ထွန်း ဆီစက် နှင့် ပဲခြမ်းခွဲစက်) ၏ ညီ</p>
-        <p class="parents"><span class="nb"><span class="latin">Dr.</span> ဦးတင်မောင်ထွန်း</span> + <span class="nb">ဒေါ်သန်းသန်းစိုး</span>
-          <small>(တော်ဝင်ထွန်းပွဲရုံ (၁) ဆင်ဖြူကျွန်း နှင့် တော်ဝင်ထွန်းပွဲရုံ (၂) မန္တလေး)</small></p>
+        <p class="kin">မကွေးတိုင်းဒေသကြီး၊ စလင်းမြို့နယ်၊ ဇီးဖြူပင်ကျေးရွာအုပ်စု၊ ကြူတော ပတ္တမြားကွက်သစ်နေ ဒေါ်မြင့်မြင့်စိုး (အလယ်တန်းပြ-ငြိမ်း)&nbsp;၏&nbsp;တူ/သား</p>
+        <p class="kin">ဆင်ဖြူကျွန်းမြို့၊ အမှတ်&nbsp;(၃)&nbsp;ရပ်ကွက်နေ ဦးမြင့်မိုရ်ထွန်း +&nbsp;ဒေါ်သက်နှင်းစိုး (တော်ဝင်ထွန်း&nbsp;ဆီစက်&nbsp;နှင့် ပဲခြမ်းခွဲစက်)&nbsp;၏&nbsp;ညီ</p>
+        <p class="parents"><span class="nb"><span class="latin">Dr.</span> ဦးတင်မောင်ထွန်း</span> +&nbsp;ဒေါ်သန်းသန်းစိုး
+          <small>(တော်ဝင်ထွန်းပွဲရုံ&nbsp;(၁) ဆင်ဖြူကျွန်း&nbsp;နှင့် တော်ဝင်ထွန်းပွဲရုံ&nbsp;(၂) မန္တလေး)</small></p>
         <p class="rel">တို့၏ သားငယ်</p>
-        <h3>ဒေါက်တာ<wbr><span class="nb">ထက်ဝေယံထွန်း</span></h3>
-        <p class="deg latin">B.V.Sc. (Yezin), M.V.Sc. (Surgery)</p>
+        <h3>ဒေါက်တာ<wbr>ထက်ဝေယံထွန်း</h3>
+        <p class="deg latin">B.V.Sc.&nbsp;(Yezin), <br class="phone">M.V.Sc.&nbsp;(Surgery)</p>
         <p class="post">ဒုဦးစီးမှူး၊ ကျောက်ပန်းတောင်းမြို့နယ်၊ တိရစ္ဆာန်မွေးမြူရေးနှင့် ကုသရေးဦးစီးဌာန</p>
       </div>
       <p class="and">နှင့်</p>
       <div class="side">
-        <p class="kin">ရှမ်းပြည်တောင်ပိုင်း၊ ပင်လောင်းမြို့၊ အနောက်ရပ်ကွက်၊ ရွှေတောင်ကြားလမ်း၊ <span class="nb">အိမ်အမှတ် (န/၂၁၅) နေ</span></p>
-        <p class="parents"><span class="nb">ဦးကျော်ရင်</span> + <span class="nb">ဒေါ်စန်းတင့်</span></p>
+        <p class="kin">ရှမ်းပြည်တောင်ပိုင်း၊ ပင်လောင်းမြို့၊ အနောက်ရပ်ကွက်၊ ရွှေတောင်ကြားလမ်း၊ အိမ်အမှတ်&nbsp;(န/၂၁၅)&nbsp;နေ</p>
+        <p class="parents">ဦးကျော်ရင် +&nbsp;ဒေါ်စန်းတင့်</p>
         <p class="rel">တို့၏ တစ်ဦးတည်းသောသမီး</p>
         <h3>ဒေါက်တာ<wbr>စန်းစန်းဌေး</h3>
-        <p class="deg latin">B.V.Sc. (Yezin), M.V.Sc. (Zoo &amp; Wildlife Medicine)</p>
+        <p class="deg latin">B.V.Sc.&nbsp;(Yezin), <br class="phone">M.V.Sc.&nbsp;(Zoo&nbsp;&amp;&nbsp;Wildlife&nbsp;Medicine)</p>
       </div>
     </div>
-    <p class="ask">တို့၏ မင်္ဂလာဧည့်ခံပွဲသို့ ကြွရောက်ပေးပါရန် <span class="nb">နှစ်ဖက်သောမိဘများနှင့်</span> ကျွန်တော်ကျွန်မတို့မှ လေးစားစွာဖြင့် ဖိတ်ကြားအပ်ပါသည်။</p>
+    <p class="ask">တို့၏ မင်္ဂလာဧည့်ခံပွဲသို့ ကြွရောက်ပေးပါရန် နှစ်ဖက်သော&nbsp;မိဘများနှင့် ကျွန်တော်ကျွန်မတို့မှ လေးစားစွာဖြင့် ဖိတ်ကြားအပ်ပါသည်။</p>
     </div>
   </section>
 
-  <figure class="wide-photo"><button class="zoom" type="button" data-photo><img src="images/4.webp" width="1600" height="1374" loading="lazy" alt="သတို့သမီး၏ နဖူးကို နမ်းနေသော သတို့သား"></button></figure>
+  <figure class="wide-photo"><button class="zoom" type="button" data-photo><img src="images/flower-road.webp" width="1280" height="647" loading="lazy" alt="နေကြာရိုင်းပန်းခင်းဘေး လမ်းပေါ်တွင် လက်တွဲလျှောက်နေသော သတို့သားနှင့် သတို့သမီး"></button></figure>
 
   <section class="plan" id="plan">
     <h2>မင်္ဂလာအစီအစဉ်</h2>
@@ -351,7 +375,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
     <article class="event">
       <div class="moon"><b>၂၃</b><span>ဒီဇင်ဘာ ၂၀၂၆</span></div>
       <h3>ဗုဒ္ဓဟူးနေ့</h3>
-      <p>၁၃၈၈ ခုနှစ်၊ နတ်တော်လဆန်း <span class="nb">(၁၄) ရက်နေ့</span></p>
+      <p>၁၃၈၈&nbsp;ခုနှစ်၊ နတ်တော်လဆန်း <span class="nb">(၁၄) ရက်နေ့</span></p>
       <ul class="week" aria-label="ဒီဇင်ဘာ ၂၀ ရက်မှ ၂၆ ရက်အထိ">
         <li><small>နွေ</small>၂၀</li><li><small>လာ</small>၂၁</li><li><small>ဂါ</small>၂၂</li><li class="day"><small>ဟူး</small>၂၃</li><li><small>တေး</small>၂၄</li><li><small>ကြာ</small>၂၅</li><li><small>နေ</small>၂၆</li>
       </ul>
@@ -367,7 +391,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
     <article class="event">
       <div class="moon waning"><b>၄</b><span>ဇန်နဝါရီ ၂၀၂၇</span></div>
       <h3>တနင်္လာနေ့</h3>
-      <p>၁၃၈၈ ခုနှစ်၊ နတ်တော်လပြည့်ကျော် <span class="nb">(၁၁) ရက်နေ့</span></p>
+      <p>၁၃၈၈&nbsp;ခုနှစ်၊ နတ်တော်လပြည့်ကျော် <span class="nb">(၁၁) ရက်နေ့</span></p>
       <ul class="week" aria-label="ဇန်နဝါရီ ၃ ရက်မှ ၉ ရက်အထိ">
         <li><small>နွေ</small>၃</li><li class="day"><small>လာ</small>၄</li><li><small>ဂါ</small>၅</li><li><small>ဟူး</small>၆</li><li><small>တေး</small>၇</li><li><small>ကြာ</small>၈</li><li><small>နေ</small>၉</li>
       </ul>
@@ -385,17 +409,23 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 
   <section class="hall">
     <i class="floral"></i><i class="floral tr"></i>
-    <h2>မြန်မာ့ရိုးရာ မင်္ဂလာပုံရိပ်များ</h2>
+    <h2>မင်္ဂလာပုံရိပ်များ</h2>
     <p class="note">ပုံကို နှိပ်၍ အကြီးချဲ့ကြည့်နိုင်ပါသည်။</p>
-    <figure class="arch"><button class="zoom" type="button" data-photo><img src="images/1.webp" width="845" height="1184" loading="lazy" alt="မြန်မာဝတ်စုံဖြင့် သတို့သားနှင့် သတို့သမီး"></button></figure>
-    <figure class="throne"><button class="zoom" type="button" data-photo><img src="images/5.webp" width="1044" height="826" loading="lazy" alt="ရွှေပလ္လင်ပေါ်တွင် ရေစက်ချနေသော သတို့သားနှင့် သတို့သမီး"></button></figure>
+    <div class="gallery">
+      <figure class="arch"><button class="zoom" type="button" data-photo><img src="images/standing.webp" width="845" height="1184" loading="lazy" alt="မြန်မာဝတ်စုံဖြင့် ရပ်နေသော သတို့သားနှင့် သတို့သမီး"></button></figure>
+      <figure class="lead"><button class="zoom" type="button" data-photo><img src="images/throne-smile.webp" width="1184" height="845" loading="lazy" alt="ရွှေပလ္လင်ပေါ်တွင် ပြုံးနေသော သတို့သားနှင့် သတို့သမီး"></button></figure>
+      <figure class="tall"><button class="zoom" type="button" data-photo><img src="images/hands.webp" width="853" height="1280" loading="lazy" alt="လက်စွပ်ဝတ်ထားသော သတို့သမီး၏လက်ကို ကိုင်ထားသော သတို့သား"></button></figure>
+      <figure><button class="zoom" type="button" data-photo><img src="images/ring.webp" width="1280" height="853" loading="lazy" alt="သတို့သမီးအား လက်စွပ်ဝတ်ပေးနေသော သတို့သား"></button></figure>
+      <figure><button class="zoom" type="button" data-photo><img src="images/standing-seated.webp" width="1035" height="828" loading="lazy" alt="ရပ်နေသော သတို့သားနှင့် ပလ္လင်ပေါ်တွင် ထိုင်နေသော သတို့သမီး"></button></figure>
+      <figure class="wide"><button class="zoom" type="button" data-photo><img src="images/garland.webp" width="1184" height="845" loading="lazy" alt="ပန်းကုံးစွပ်ထားသော သတို့သားနှင့် သတို့သမီး"></button></figure>
+      <figure><button class="zoom" type="button" data-photo><img src="images/blessing.webp" width="1039" height="831" loading="lazy" alt="လက်အုပ်ချီနေသော သတို့သားနှင့် သတို့သမီး"></button></figure>
+      <figure><button class="zoom" type="button" data-photo><img src="images/throne-gaze.webp" width="1037" height="830" loading="lazy" alt="ပလ္လင်ပေါ်တွင် အချင်းချင်းကြည့်နေသော သတို့သားနှင့် သတို့သမီး"></button></figure>
+      <figure><button class="zoom" type="button" data-photo><img src="images/water-1.webp" width="1044" height="826" loading="lazy" alt="ရွှေဖလားကိုယ်စီကိုင်ထားသော သတို့သားနှင့် သတို့သမီး"></button></figure>
+      <figure><button class="zoom" type="button" data-photo><img src="images/water-2.webp" width="1035" height="828" loading="lazy" alt="ရွှေဖလားထဲသို့ ရေသွန်းလောင်းနေသော သတို့သားနှင့် သတို့သမီး"></button></figure>
+    </div>
   </section>
 
-  <section class="gift" id="gift">
-    <div>
-      <h2>လက်ဖွဲ့ပေးပို့ရန်</h2>
-      <p>အဝေးမှ လက်ဖွဲ့ပေးပို့လိုပါက KBZPay ဖြင့် ဤ QR ကို စကင်ဖတ်နိုင်ပါသည်။ ဖုန်းတစ်လုံးတည်းဖြင့် ကြည့်နေပါက QR ပုံကို သိမ်းပြီး KBZPay ထဲမှ ဖွင့်ပါ။</p>
-    </div>
+  <section class="gift" id="gift" aria-label="KBZPay QR">
     <div>
       <div class="qr"><img src="images/kpay-qr.jpg" width="581" height="572" loading="lazy" alt="KBZPay QR ကုဒ်"></div>
       <a class="btn solid" href="images/kpay-qr.jpg" download="wedding-kpay-qr.jpg">QR ပုံ သိမ်းရန်</a>
@@ -404,7 +434,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 
   <section class="thanks">
     <div class="thanks-grid">
-      <figure class="close-up"><button class="zoom" type="button" data-photo><img src="images/3.webp" width="1035" height="828" loading="lazy" alt="ရွှေဖလားထဲသို့ ရေသွန်းလောင်းနေသော သတို့သားနှင့် သတို့သမီး"></button></figure>
+      <figure class="close-up"><button class="zoom" type="button" data-photo><img src="images/forehead-kiss.webp" width="1280" height="1099" loading="lazy" alt="သတို့သမီး၏ နဖူးကို နမ်းနေသော သတို့သား"></button></figure>
       <div class="thanks-text">
         <h2>ကျေးဇူးတင်ရှိပါသည်</h2>
         <p>ကြွရောက်ချီးမြှင့်ပေးမည့် မိတ်ဆွေများအားလုံးကို အထူးကျေးဇူးတင်ရှိပါသည်။</p>
@@ -426,6 +456,8 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 
 <dialog id="viewer" aria-label="ဓာတ်ပုံများ">
   <div class="viewer-bar"><span id="viewer-n"></span><button type="button" id="viewer-x">ပိတ်ရန်</button></div>
+  <button class="viewer-nav" type="button" id="viewer-prev" aria-label="ရှေ့ပုံ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button>
+  <button class="viewer-nav" type="button" id="viewer-next" aria-label="နောက်ပုံ"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button>
   <div class="track" id="track" tabindex="0"></div>
 </dialog>
 <audio id="bgm" src="music/background-music.m4a" loop preload="none"></audio>
@@ -445,6 +477,22 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
   var $ = function (id) { return document.getElementById(id); };
   var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var my = function (n) { return String(n).replace(/\d/g, function (d) { return '၀၁၂၃၄၅၆၇၈၉'[d]; }); };
+
+  /* ---------- Burmese line breaks: browsers may split a word such as အနောက်|ရပ်ကွက်.
+     Break only at the spaces typed in the HTML; use &nbsp; where two parts must stay together. ---------- */
+  document.querySelectorAll('#page h2, #page h3, #page p, #page dd, #page li, .cover-text p').forEach(function (el) {
+    var walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), nodes = [], n;
+    while ((n = walk.nextNode())) if (/[\u1000-\u109F]/.test(n.data) && !n.parentNode.closest('.nb, .ph')) nodes.push(n);
+    nodes.forEach(function (t) {
+      var out = document.createDocumentFragment();
+      t.data.split(/([ \n\t]+)/).forEach(function (part) {
+        if (!part) return;
+        if (/^[ \n\t]+$/.test(part)) { out.append(' '); return; }
+        var s = document.createElement('span'); s.className = 'ph'; s.textContent = part; out.append(s);
+      });
+      t.replaceWith(out);
+    });
+  });
 
   /* ---------- grass field: plumes are drawn once as sprites, then only rotated ---------- */
   var SW = 150, SH = 620, sprites = null;
@@ -571,7 +619,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
   btns.forEach(function (b, i) {
     b.addEventListener('click', function () {
       if (!track.children.length) btns.forEach(function (x) {
-        var s = x.querySelector('img'), im = new Image(); im.src = s.src; im.alt = s.alt; track.appendChild(im);
+        var s = x.querySelector('img'), im = new Image(); im.loading = 'lazy'; im.src = s.src; im.alt = s.alt; track.appendChild(im);
       });
       viewer.showModal(); document.body.classList.add('locked');
       track.scrollLeft = i * track.clientWidth; count(); track.focus({ preventScroll: true });
@@ -580,8 +628,11 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
   track.addEventListener('scroll', count, { passive: true });
   track.addEventListener('keydown', function (e) {
     var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
-    if (d) { e.preventDefault(); track.scrollBy({ left: d * track.clientWidth, behavior: reduced ? 'auto' : 'smooth' }); }
+    if (d) { e.preventDefault(); step(d); }
   });
+  function step(d) { track.scrollBy({ left: d * track.clientWidth, behavior: reduced ? 'auto' : 'smooth' }); }
+  $('viewer-prev').addEventListener('click', function () { step(-1); });
+  $('viewer-next').addEventListener('click', function () { step(1); });
   $('viewer-x').addEventListener('click', function () { viewer.close(); });
   viewer.addEventListener('close', function () { document.body.classList.remove('locked'); });
 })();
