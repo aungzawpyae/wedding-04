@@ -106,7 +106,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 .cover-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; border-radius: 50vw 50vw 2px 2px; }
 /* Cover and first page share one scale: heading, small words, names */
 .cover-text .kind, .hero-text .kind { font: 500 clamp(20px, 5.9vw, 28px)/1.75 var(--display); color: var(--bronze); }
-.cover-text .name { font: 500 clamp(28px, 8.8vw, 52px)/1.65 var(--display); margin-top: 6px; }
+.cover-text .name { font: 500 clamp(22px, 6.8vw, 44px)/1.65 var(--display); margin-top: 6px; }
 .cover-text .kind + .name { margin-top: 14px; }
 .cover-text .and { font-size: 18px; line-height: 1.7; color: var(--cocoa-soft); }
 .cover-foot { display: grid; gap: 12px; }
@@ -122,9 +122,9 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 /* ---------- hero: names on the sky, photo rises out of it ---------- */
 .hero { background: linear-gradient(var(--sky), #d9e9f8); position: relative; }
 .hero-text { padding: max(40px, calc(env(safe-area-inset-top) + 24px)) var(--gutter) 0; position: relative; z-index: 1; }
-.hero h1 { font-size: clamp(31px, 9.8vw, 64px); line-height: 1.65; margin-top: 12px; }
-.hero h1 small { display: block; margin-bottom: 6px; font: 400 18px/1.8 var(--body); color: var(--cocoa-soft); }
-.hero h1 span { display: block; }
+.hero h1 { font-size: clamp(22px, 6.8vw, 46px); line-height: 1.65; margin-top: 12px; }
+.hero h1 small { display: block; font: 400 18px/1.8 var(--body); color: var(--cocoa-soft); }
+.hero h1 > span { display: block; }
 .hero .when { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; font-size: 16px; line-height: 1.85; }
 .hero .when b { display: block; font-size: 17px; font-weight: 600; }
 .hero figure { margin-top: -20px; }
@@ -153,7 +153,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
 .side .parents { font-size: 18px; font-weight: 600; }
 .side .parents small { display: block; font-size: 16px; font-weight: 400; color: var(--cocoa-soft); }
 .side .rel { margin-top: 4px; }
-.side h3 { font-size: clamp(25px, 7.6vw, 36px); color: var(--bronze); margin-top: 16px; line-height: 1.7; }
+.side h3 { font-size: clamp(21px, 6.4vw, 32px); color: var(--bronze); margin-top: 16px; line-height: 1.7; }
 .side .deg { font-size: 17px; }
 .side .post { margin-top: 4px; }
 .card .and { display: flex; align-items: center; gap: 16px; margin: 30px 0; font: 500 20px/1.9 var(--display); color: var(--bronze); }
@@ -310,9 +310,9 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
   <canvas id="cover-field" aria-hidden="true"></canvas>
   <div class="cover-text">
     <p class="kind">မင်္ဂလာဧည့်ခံပွဲ ဖိတ်ကြားလွှာ</p>
-    <p class="name">ထက်ဝေယံထွန်း</p>
+    <p class="name"><span class="nb">ဒေါက်တာထက်ဝေယံထွန်း</span></p>
     <p class="and">နှင့်</p>
-    <p class="name">စန်းစန်းဌေး</p>
+    <p class="name"><span class="nb">ဒေါက်တာစန်းစန်းဌေး</span></p>
   </div>
   <figure class="cover-photo"><div class="frame"><img src="images/standing.webp" width="845" height="1184" fetchpriority="high" alt="မြန်မာဝတ်စုံဖြင့် သတို့သားနှင့် သတို့သမီး"></div></figure>
   <canvas id="cover-front" aria-hidden="true"></canvas>
@@ -327,8 +327,9 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
     <div class="hero-text">
       <p class="kind">မင်္ဂလာဧည့်ခံပွဲ ဖိတ်ကြားလွှာ</p>
       <h1>
-        <span><small>ဒေါက်တာ</small>ထက်ဝေယံထွန်း</span>
-        <span><small>နှင့် ဒေါက်တာ</small>စန်းစန်းဌေး</span>
+        <span class="nb">ဒေါက်တာထက်ဝေယံထွန်း</span>
+        <small>နှင့်</small>
+        <span class="nb">ဒေါက်တာစန်းစန်းဌေး</span>
       </h1>
       <ul class="when">
         <li><b>၂၃ ဒီဇင်ဘာ ၂၀၂၆ (ဗုဒ္ဓဟူးနေ့)</b>ပင်လောင်းမြို့၊ <span class="nb">လောကနတ်ခန်းမ</span></li>
@@ -350,7 +351,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
         <p class="parents"><span class="nb"><span class="latin">Dr.</span> ဦးတင်မောင်ထွန်း</span> +&nbsp;ဒေါ်သန်းသန်းစိုး
           <small>(တော်ဝင်ထွန်းပွဲရုံ&nbsp;(၁) ဆင်ဖြူကျွန်း&nbsp;နှင့် တော်ဝင်ထွန်းပွဲရုံ&nbsp;(၂) မန္တလေး)</small></p>
         <p class="rel">တို့၏ သားငယ်</p>
-        <h3>ဒေါက်တာ<wbr>ထက်ဝေယံထွန်း</h3>
+        <h3><span class="nb">ဒေါက်တာထက်ဝေယံထွန်း</span></h3>
         <p class="deg latin">B.V.Sc.&nbsp;(Yezin), <br class="phone">M.V.Sc.&nbsp;(Surgery)</p>
         <p class="post">ဒုဦးစီးမှူး၊ ကျောက်ပန်းတောင်းမြို့နယ်၊ တိရစ္ဆာန်မွေးမြူရေးနှင့် ကုသရေးဦးစီးဌာန</p>
       </div>
@@ -359,7 +360,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
         <p class="kin">ရှမ်းပြည်တောင်ပိုင်း၊ ပင်လောင်းမြို့၊ အနောက်ရပ်ကွက်၊ ရွှေတောင်ကြားလမ်း၊ အိမ်အမှတ်&nbsp;(န/၂၁၅)&nbsp;နေ</p>
         <p class="parents">ဦးကျော်ရင် +&nbsp;ဒေါ်စန်းတင့်</p>
         <p class="rel">တို့၏ တစ်ဦးတည်းသောသမီး</p>
-        <h3>ဒေါက်တာ<wbr>စန်းစန်းဌေး</h3>
+        <h3><span class="nb">ဒေါက်တာစန်းစန်းဌေး</span></h3>
         <p class="deg latin">B.V.Sc.&nbsp;(Yezin), <br class="phone">M.V.Sc.&nbsp;(Zoo&nbsp;&amp;&nbsp;Wildlife&nbsp;Medicine)</p>
       </div>
     </div>
@@ -438,7 +439,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
       <div class="thanks-text">
         <h2>ကျေးဇူးတင်ရှိပါသည်</h2>
         <p>ကြွရောက်ချီးမြှင့်ပေးမည့် မိတ်ဆွေများအားလုံးကို အထူးကျေးဇူးတင်ရှိပါသည်။</p>
-        <p class="names"><span class="nb">ထက်ဝေယံထွန်း</span> <span class="nb">နှင့် စန်းစန်းဌေး</span></p>
+        <p class="names"><span class="nb">ဒေါက်တာထက်ဝေယံထွန်း</span> <span class="nb">နှင့် ဒေါက်တာစန်းစန်းဌေး</span></p>
       </div>
     </div>
     <canvas id="end-field" aria-hidden="true"></canvas>
@@ -472,7 +473,7 @@ button, a { font: inherit; color: inherit; -webkit-tap-highlight-color: transpar
     { town: 'ဆင်ဖြူကျွန်းမြို့', venue: 'မဟာဝိသုတာရာမ (တောင်) စာသင်တိုက်', allDay: '20270104/20270105' }
   ];
   var SHARE_URL = 'https://htet-san-wedding.vercel.app/?v=5'; // raise v when the link preview changes, so chat apps fetch it again
-  var TITLE = 'ထက်ဝေယံထွန်း နှင့် စန်းစန်းဌေး မင်္ဂလာပွဲ';
+  var TITLE = 'ဒေါက်တာထက်ဝေယံထွန်း နှင့် ဒေါက်တာစန်းစန်းဌေး မင်္ဂလာပွဲ';
 
   var $ = function (id) { return document.getElementById(id); };
   var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
